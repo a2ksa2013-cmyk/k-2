@@ -1,0 +1,33 @@
+{
+  "name": "استمارة تقييم الأداء الوظيفي - متوسطة عمائر بن صنعاء",
+  "short_name": "تقييم عمائر بن صنعاء",
+  "description": "استمارة تقييم الأداء الوظيفي لمتوسطة عمائر بن صنعاء - قطاع الشملي 1448هـ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f766e",
+  "theme_color": "#0f766e",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
